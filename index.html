@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodBuddy - Kuliner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #ffeef6; 
+        }
+        .divider {
+            height: 3px;
+            background: linear-gradient(to right, #ff8fcb, #a5d8ff);
+            margin: 40px 0;
+            border-radius: 10px;
+        }
+        .badge-custom {
+            background-color: #ff8fcb; 
+        }
+        .footer {
+            background-color: #ff9dc9;
+        }
+        .banner-item{
+            height: 430px;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body>
+
+   <div class="container-fluid">
+        <div class="row">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+     <a class="navbar-brand" href="#">
+      <img src="gambar/LOGO.jpg" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+      <b>FoodBuddy</b>
+    </a>
+   <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+         <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="trending.html">TRENDING</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="profil.html">PROFILE</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           PENDUKUNG
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://skilvul.com/">skilvul</a></li>
+            <li><a class="dropdown-item" href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">bootstrap</a></li>
+            <li><a class="dropdown-item" href="https://lynk.id/tatatititutu">lynk.id</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Website Lainnya</a></li>
+          </ul>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        </div>
+
+        <hr style="border: 4px brown double;">
+
+    <!-- CAROUSEL -->
+ <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="gambar/TastyBite_0047.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="gambar/burger.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="gambar/makanan-dan-minuman.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    
+    <!--     TRENDING SECTION      -->
+    <div class="container mb-5">
+        <h3 class="fw-bold mb-4">Trending Minggu Ini</h3>
+
+        <div class="card">
+        <div class="card-body">
+            <div class="row">
+            <div class="col">
+              <p class="m-0"><b>#01</b> • oleh <em>Admin</em> </p>
+              <h4 class="mt-1">Bakso Pedas Mampus</h4>
+              <small>Diposting: 13.02 / 29 Nov</small>
+              <div class="mt-2">
+                ❤ 120 &nbsp; • &nbsp; 💬 90
+              </div>
+            </div>
+            </div>
+        </div>
+        </div>
+        <br>
+        <div class="card">
+        <div class="card-body">
+            <div class="row">
+            <div class="col">
+              <p class="m-0"><b>#02</b> • oleh <em>Admin</em> </p>
+              <h4 class="mt-1">Sate Madura</h4>
+              <small>Diposting: 09.00 / 26 Nov</small>
+              <div class="mt-2">
+                ❤ 90 &nbsp; • &nbsp; 💬 26
+              </div>
+            </div>
+            </div>
+        </div>
+        </div>
+        <br>
+        <div class="card">
+        <div class="card-body">
+            <div class="row">
+            <div class="col">
+              <p class="m-0"><b>#03</b> • oleh <em>Admin</em> </p>
+              <h4 class="mt-1">Seblak luber</h4>
+              <small>Diposting: 20.45 / 24 Nov</small>
+              <div class="mt-2">
+                ❤ 200 &nbsp; • &nbsp; 💬 130
+              </div>
+            </div>
+            </div>
+        </div>
+        </div>
+        <br>
+        <div class="card">
+        <div class="card-body">
+            <div class="row">
+            <div class="col">
+              <p class="m-0"><b>#02</b> • oleh <em>Admin</em> </p>
+              <h4 class="mt-1">Warung Mie Ayam wenakpol </h4>
+              <small>Diposting: 11.20 / 23 Nov</small>
+              <div class="mt-2">
+                ❤ 167 &nbsp; • &nbsp; 💬 88
+              </div>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    
+    <!--      ARTICLE SECTION      -->
+    <div class="container mb-5">
+        <h3 class="fw-bold mb-4">Artikel Kuliner</h3>
+        <div class="card-group">
+  <div class="card mb-4">
+    <img src="gambar/mie aceh.jpg" class="card-img-top img-fluid" style="height: 250px; object-fit: cover;" >
+    <div class="card-body">
+      <h5 class="card-title"><b>Mie Aceh</b></h5>
+      <p class="card-text">
+        <ul>
+            <li>Deskripsi : Mie dengan bumbu rempah kuat khas Aceh, disajikan dengan kuah atau goreng.</li>
+            <li>Ciri khas : Pedas, berbumbu pekat, pakai daging/seafood.</li>
+        </ul>
+      </p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+   <div class="card mb-4">
+    <img src="gambar/soto.jpeg" class="card-img-top img-fluid" style="height: 250px; object-fit: cover;">
+    <div class="card-body">
+      <h5 class="card-title"><b>Soto Medan</b></h5>
+      <p class="card-text">
+        <ul>
+            <li>Deskripsi : Soto santan dengan warna kuning kehijauan dan aroma rempah.</li>
+            <li>Ciri khas : Kuah lebih kental dari pada soto lain, topping ayam/sapi.</li>
+        </ul>
+      </p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+   <div class="card mb-4">
+    <img src="gambar/bika ambon.jpeg" class="card-img-top img-fluid" style="height: 250px; object-fit: cover;">
+    <div class="card-body">
+      <h5 class="card-title"><b>Bika Ambon</b></h5>
+      <p class="card-text">
+        <ul>
+            <li>Deskripsi : Kue bertekstur bersarang dengan aroma wangi pandan dan serai.</li>
+            <li>Ciri khas : Manis, legit, lembut, Khas Medan.</li>
+        </ul>
+      </p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+</div>
+</div>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+
+    <!--     DISCOVER SECTION      -->
+    <div class="container mb-5">
+        <h3 class="fw-bold mb-4">Discover Kuliner</h3>
+        <span class="badge badge-custom me-2">#Dessert</span>
+        <span class="badge badge-custom me-2">#StreetFood</span>
+        <span class="badge badge-custom me-2">#Minuman</span>
+
+        <br><br>
+
+        <!-- Discover Link -->
+        <a href="#" class="fw-semibold">Lihat semua kuliner →</a>
+
+        <br><br>
+
+        <!-- Subscription Form -->
+        <form class="w-50">
+            <label class="form-label fw-semibold">Berlangganan rekomendasi kuliner</label>
+            <input type="text" class="form-control mb-2" placeholder="Masukkan email anda">
+            <button class="btn btn-primary w-100" style="background:#ff8fcb; border:none;">
+                Subscribe
+            </button>
+        </form>
+    </div>
+
+
+<hr>
+    <!--FOOTER SECTION-->
+  <footer class="footer py-5">
+   <div class="card-footer text-body-secondary text-center">
+    Qanita Adetya | Si - 3G | Desain Website Lanjutan
+  </div>
+  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
